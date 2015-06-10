@@ -1,0 +1,2 @@
+- We do not handle injections.
+- We try to match patterns that handle associativity in Xtext and turn this into the correct associative SDF. However, this is not guaranteed to work (e.g. when using injections)
