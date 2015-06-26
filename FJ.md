@@ -1,6 +1,6 @@
 # Converting Featherweight Java
-
-`grammar org.eclipse.xtext.example.FJ with org.eclipse.xtext.common.Terminals
+```
+grammar org.eclipse.xtext.example.FJ with org.eclipse.xtext.common.Terminals
 
 generate fj "http://example.xtext.org/FJ"
 
@@ -114,6 +114,6 @@ BoolConstant:
 
 Argument:
 	Expression;
-`
+```
 
-Other than the obvious name generation, the sections that have a comment included are the areas where we still need to improve upon.
+Other than the obvious name generation, the sections that have a comment included are the areas where we still need to improve upon. The comments show what the desired output would look like.
