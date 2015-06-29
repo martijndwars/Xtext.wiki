@@ -24,7 +24,7 @@ This document describes the phases that an Xtext program goes through when conve
 
 ## Phase 4: intermediate Xtext to SDF
 - Turn 'ugly Xtext' into 'beautiful SDF'
- - Add associativity rules while doing so
+ - Add associativity rules while doing so. Because in phase 1 the rules are expanded, the pattern for matching associativity is a bit different (e.g. for left associativity, instead of 'any' cardinality, we expect 'multiple' cardinality).
 
 ## Phase 5: Post-process SDF
 - Extract associativity from SDF productions and then use those to add associativity in priority groups (using NaBL). See also #31.
